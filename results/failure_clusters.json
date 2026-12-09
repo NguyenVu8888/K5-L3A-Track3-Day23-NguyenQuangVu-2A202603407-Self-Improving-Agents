@@ -92,8 +92,8 @@
         "task_id": "dev-dedupe-d3da4beb4a"
       }
     ],
-    "hypothesis": "Agent v0 qua test công khai nhưng bỏ sót yêu cầu từ chối đầu vào rỗng và kích thước size <= 0 trong các tác vụ họ chunk (bằng chứng: dev-chunk-50ce085b3a, dev-chunk-5a0b7d48d0, dev-chunk-f227677edf đều trượt evaluator với tag edge_empty).",
     "hypothesis": "Agent v0 qua test công khai nhưng không bảo toàn thứ tự xuất hiện đầu tiên khi lọc trùng kèm item dạng list/reverse/sentinel trong họ dedupe (bằng chứng: dev-dedupe-0ca8583033, dev-dedupe-8b4a15e2ea, dev-dedupe-d3da4beb4a trượt evaluator với tag edge_order).",
+    "key": "dedupe:edge_order",
     "split": "dev",
     "task_ids": [
       "dev-dedupe-0ca8583033",
@@ -143,8 +143,8 @@
         "task_id": "dev-moving-average-fb26dc304b"
       }
     ],
-    "hypothesis": "Agent v0 qua test công khai nhưng bỏ sót yêu cầu từ chối đầu vào rỗng và kích thước size <= 0 trong các tác vụ họ chunk (bằng chứng: dev-chunk-50ce085b3a, dev-chunk-5a0b7d48d0, dev-chunk-f227677edf đều trượt evaluator với tag edge_empty).",
     "hypothesis": "Agent v0 qua test công khai nhưng thiếu kiểm tra biên cho cửa sổ trượt (window <= 0, window > len(items) và đầu vào rỗng) trong họ moving_average (bằng chứng: dev-moving-average-67f4d2b7bd, dev-moving-average-e03ee8f35c, dev-moving-average-fb26dc304b trượt evaluator với tag edge_window).",
+    "key": "moving_average:edge_window",
     "split": "dev",
     "task_ids": [
       "dev-moving-average-67f4d2b7bd",
