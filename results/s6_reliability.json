@@ -1,0 +1,78 @@
+{
+  "alerted_weeks": [
+    3,
+    4
+  ],
+  "conditions": {
+    "config": "versions/v0",
+    "k_runs": 3,
+    "mode": "mock",
+    "model": "qwen/qwen3-coder-30b-a3b-instruct",
+    "note": "In deterministic mock mode pass@3 equals pass^3 because repeated runs produce identical outcomes; divergence requires live sampling.",
+    "seed": 2311,
+    "split": "val"
+  },
+  "drift_threshold": 0.85,
+  "pass_all_3": 0.5,
+  "pass_at_3": 0.5,
+  "runs": [
+    {
+      "config": "versions/v0",
+      "mode": "mock",
+      "model": "qwen/qwen3-coder-30b-a3b-instruct",
+      "passed": 20,
+      "rate": 0.5,
+      "run": 1,
+      "run_id": "stretch-val-1cb3509a2ca0444da55e99942fe3f183",
+      "seed": 2311,
+      "split": "val",
+      "total": 40
+    },
+    {
+      "config": "versions/v0",
+      "mode": "mock",
+      "model": "qwen/qwen3-coder-30b-a3b-instruct",
+      "passed": 20,
+      "rate": 0.5,
+      "run": 2,
+      "run_id": "stretch-val-8005cb997295443997c92c73a1298899",
+      "seed": 2311,
+      "split": "val",
+      "total": 40
+    },
+    {
+      "config": "versions/v0",
+      "mode": "mock",
+      "model": "qwen/qwen3-coder-30b-a3b-instruct",
+      "passed": 20,
+      "rate": 0.5,
+      "run": 3,
+      "run_id": "stretch-val-ed3504e9edc046599c2fe970d31dd265",
+      "seed": 2311,
+      "split": "val",
+      "total": 40
+    }
+  ],
+  "weekly_alerts": [
+    {
+      "alert": false,
+      "rate": 0.94,
+      "week": 1
+    },
+    {
+      "alert": false,
+      "rate": 0.91,
+      "week": 2
+    },
+    {
+      "alert": true,
+      "rate": 0.84,
+      "week": 3
+    },
+    {
+      "alert": true,
+      "rate": 0.79,
+      "week": 4
+    }
+  ]
+}
