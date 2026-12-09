@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | Chốt trước khi tạo ứng viên: `min_net_gain = 4` (+10 pp trên 40 cặp) để mức cải thiện đủ rõ; `max_broken = 2` tránh tăng ròng che khuất hồi quy; `max_protected_broken = 0` và `max_critical = 0` để bảo vệ các tác vụ trọng yếu và độ ổn định; `max_token_increase_pct = 20` để không nhồi context; `require_significance = false` với `alpha = 0.10` (vẫn báo p và CI 90% do mẫu n = 40 nhỏ); `smoke_required = 3` đảm bảo vận hành trước khi đổi ACTIVE. |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng
